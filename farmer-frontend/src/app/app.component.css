@@ -1,0 +1,21 @@
+/* app.component.css */
+main {
+  padding: 0;
+  margin: 0;
+}
+
+.auth-links {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  flex-grow: 1;
+}
+:host {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.app-main {
+  margin-top: 60px; /* same as navbar height */
+}

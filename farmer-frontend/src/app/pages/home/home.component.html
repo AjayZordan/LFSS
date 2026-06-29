@@ -1,0 +1,31 @@
+<main>
+  <app-home-menu></app-home-menu>
+
+  <!-- Panel 1 – Intro -->
+  <section #section class="panel bg-intro">
+    <div class="container">
+      <h1 class="title">{{ 'HOME_TITLE' | translate }}</h1>
+      <p class="lead">{{ 'HOME_TAGLINE' | translate }}</p>
+    </div>
+  </section>
+
+  <!-- Panel 2 – Why use it -->
+  <section #section class="panel bg-need">
+    <div class="container">
+      <h2 class="subtitle">{{ 'WHY_USE' | translate }}</h2>
+      <ul class="bullets">
+        <li>{{ 'NEED_1' | translate }}</li>
+        <li>{{ 'NEED_2' | translate }}</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Panel 3 – About / Contact -->
+  <section #section class="panel bg-contact">
+    <div class="container">
+      <h2 class="subtitle">{{ 'ABOUT' | translate }}</h2>
+      <p class="text">{{ 'ABOUT_DETAILS' | translate }}</p>
+      <p class="text">{{ 'EMAIL_PHONE' | translate }}</p>
+    </div>
+  </section>
+</main>

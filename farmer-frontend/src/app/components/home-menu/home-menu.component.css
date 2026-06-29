@@ -1,0 +1,76 @@
+.menu-container {
+  position: fixed;
+  top: 1rem;
+  right: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  z-index: 10000;
+}
+
+/* Hamburger Icon */
+.hamburger {
+  font-size: 1.8rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Menu buttons hidden by default */
+.menu-buttons {
+  display: none;
+  margin-top: 0.5rem;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: flex-end;
+}
+
+/* Show menu buttons when .show class is applied */
+.menu-buttons.show {
+  display: flex;
+}
+
+/* Button styling */
+.menu-btn {
+  background: linear-gradient(to right, #4caf50, #2e7d32);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.menu-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+.lang-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.menu-btn.lang {
+  background: linear-gradient(to right, #2ecc71, #27ae60); /* green gradient */
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.menu-btn.lang:hover {
+  transform: scale(1.05);
+}
+

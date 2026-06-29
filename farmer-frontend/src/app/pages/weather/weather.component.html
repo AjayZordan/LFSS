@@ -1,0 +1,33 @@
+<!-- src/app/pages/weather/weather.component.html -->
+
+<div class="fullscreen-bg">
+  <!-- ✅ Background Video -->
+  <video autoplay muted loop class="bg-video" [attr.src]="weatherVideoUrl"></video>
+
+  <div class="weather-container">
+    <div class="weather-header">
+      <h2>🌧️ {{ 'WEATHER' | translate }}</h2>
+      <h3>{{ 'WEATHER_LOADED' | translate }}</h3>
+
+      <a routerLink="/" class="home-link">🏠 {{ 'GO_HOME' | translate }}</a>
+    </div>
+
+    <h2>🌤️ {{ 'WEATHER_INFO' | translate }}</h2>
+    <h3>{{ 'WEATHER_COMPONENT_LOADED' | translate }}</h3>
+
+    <input [(ngModel)]="city" [placeholder]="'ENTER_CITY' | translate" />
+
+    <button (click)="fetchWeather()">{{ 'GET_WEATHER' | translate }}</button>
+    <button (click)="getCurrentLocationWeather()">📍 {{ 'USE_LOCATION' | translate }}</button>
+
+    <div *ngIf="weatherData" class="weather-info">
+      <h3>{{ weatherData.name }}</h3>
+      <img [src]="getWeatherIcon()" alt="Weather Icon" />
+      <p>🌡️ {{ 'TEMP' | translate }}: {{ weatherData.main.temp }} °C</p>
+      <p>💧 {{ 'HUMIDITY' | translate }}: {{ weatherData.main.humidity }}%</p>
+      <p>🌧️ {{ 'RAIN' | translate }}: {{ weatherDescriptionKey | translate }}</p>
+
+      <p>🌬️ {{ 'WIND' | translate }}: {{ weatherData.wind.speed }} m/s</p>
+    </div>
+  </div>
+</div>

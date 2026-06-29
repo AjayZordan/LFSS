@@ -1,0 +1,21 @@
+<div class="menu-container">
+  <button class="hamburger" (click)="toggleMenu()">☰</button>
+
+  <div class="menu-buttons" [class.show]="menuOpen">
+    <a routerLink="/weather">
+      <button class="menu-btn">{{ 'WEATHER' | translate }}</button>
+    </a>
+    <a routerLink="/crop-info">
+      <button class="menu-btn">{{ 'CROP' | translate }}</button>
+    </a>
+
+    <!-- 🌐 Language Selector as Buttons -->
+    <div class="lang-btn-group">
+      <button class="menu-btn lang" (click)="changeLanguage('en')">🇬🇧 English</button>
+      <button class="menu-btn lang" (click)="changeLanguage('hi')">🇮🇳 हिंदी</button>
+      <button class="menu-btn lang" (click)="changeLanguage('ta')">🇮🇳 தமிழ்</button>
+      <button class="menu-btn lang" (click)="changeLanguage('kan')">🇮🇳 ಕನ್ನಡ</button>
+      <button class="menu-btn lang" (click)="changeLanguage('te')">🇮🇳 తెలుగు</button>
+    </div>
+  </div>
+</div>

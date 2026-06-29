@@ -1,0 +1,35 @@
+<div class="crop-info-wrapper">
+  <header class="header">
+    <a routerLink="/" class="brand">{{ 'HOME_TITLE' | translate }}</a>
+  </header>
+
+  <div class="crop-info-box">
+    <h2>{{ 'CROP_TITLE' | translate }}</h2>
+
+    <form class="crop-form">
+      <label>{{ 'SEASON' | translate }}</label>
+      <select [(ngModel)]="selectedSeason" name="season" required>
+        <option *ngFor="let season of seasons" [value]="season">{{ season }}</option>
+      </select>
+
+      <label>{{ 'CITY' | translate }}</label>
+      <select [(ngModel)]="selectedCity" name="city" required>
+        <option *ngFor="let city of cities" [value]="city">{{ city }}</option>
+      </select>
+
+      <label>{{ 'SOIL' | translate }}</label>
+      <select [(ngModel)]="selectedSoil" name="soil" required>
+        <option *ngFor="let soil of soils" [value]="soil">{{ soil }}</option>
+      </select>
+
+      <button type="button" (click)="showRecommendedCrops()">{{ 'GET_CROPS' | translate }}</button>
+    </form>
+
+    <div *ngIf="recommendedCrops.length">
+      <h3>{{ 'RECOMMENDED' | translate }}</h3>
+      <ul>
+        <li *ngFor="let crop of recommendedCrops">{{ crop }}</li>
+      </ul>
+    </div>
+  </div>
+</div>

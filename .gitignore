@@ -1,0 +1,10 @@
+cd /path/to/LFSS
+cat > .gitignore << 'EOF'
+node_modules/
+.angular/
+.DS_Store
+*.mp4
+.env
+*.log
+dist/
+EOF
